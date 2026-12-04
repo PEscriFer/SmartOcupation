@@ -1,0 +1,9 @@
+# IntelliJ y Maven
+.idea/
+*.iml
+target/
+
+# documentos que no son parte del programa
+*.docx
+*.pdf
+~$*
